@@ -1,0 +1,42 @@
+{
+  "10.1038/nature12373": {
+    "verified": true,
+    "crossref_found": true,
+    "openalex_found": true,
+    "title": "Sample Verified Reference",
+    "year": 2013,
+    "official_years": [2013],
+    "is_retracted": false,
+    "retraction_source": ""
+  },
+  "10.1038/nature14539": {
+    "verified": true,
+    "crossref_found": true,
+    "openalex_found": true,
+    "title": "Deep learning",
+    "year": 2015,
+    "official_years": [2015],
+    "is_retracted": false,
+    "retraction_source": ""
+  },
+  "10.1000/retracted.demo": {
+    "verified": true,
+    "crossref_found": true,
+    "openalex_found": true,
+    "title": "Retracted Demonstration Study",
+    "year": 2020,
+    "official_years": [2020],
+    "is_retracted": true,
+    "retraction_source": "Crossref+OpenAlex"
+  },
+  "10.9999/fabricated.demo": {
+    "verified": false,
+    "crossref_found": false,
+    "openalex_found": false,
+    "title": "",
+    "year": null,
+    "official_years": [],
+    "is_retracted": false,
+    "retraction_source": ""
+  }
+}

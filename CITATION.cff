@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "pandoc-verify-dois: Pandoc Lua Filter and Python Helper for Live DOI and Retraction Verification"
+message: "If you use this Pandoc filter in reproducible manuscripts or Quarto publications, please cite it using the metadata below."
+type: software
+version: "0.1.0"
+date-released: "2026-12-25"
+license: MIT
+authors:
+  - family-names: Muguna
+    given-names: Lewis
+    affiliation: Anagum AI
+repository-code: "https://github.com/lewis-hue/pandoc-verify-dois"
+url: "https://app.anagumai.com/free-tools/citation-verifier"
+keywords:
+  - pandoc
+  - lua-filter
+  - quarto
+  - citations
+  - doi
+  - bibtex
+  - crossref
+  - openalex
+  - academic-writing
